@@ -138,3 +138,7 @@ details p { margin: .5rem 0 0; }
 .badge.machine { color: var(--muted); }
 .badge.online { color: #60a5fa; }
 .machines .badge { cursor: default; }
+
+table.params { border-collapse: collapse; margin-top: .5rem; font-size: .9rem; }
+table.params th { text-align: left; color: var(--muted); font-weight: 500; }
+table.params th, table.params td { padding: .15rem 1.2rem .15rem 0; }
